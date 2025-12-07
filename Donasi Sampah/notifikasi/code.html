@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notifikasi - Aplikasi Donasi Sampah</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4CAF50",
+            "primary-light": "#E8F5E9",
+            "background-light": "#FAFAFA",
+            "background-dark": "#121212",
+            "text-light": "#333333",
+            "text-dark": "#E0E0E0",
+            "text-secondary-light": "#666666",
+            "text-secondary-dark": "#BDBDBD",
+            "border-light": "#EEEEEE",
+            "border-dark": "#424242",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm">
+<button class="flex size-10 items-center justify-center text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-tight text-text-light dark:text-text-dark">Notifikasi</h1>
+<button class="shrink-0 text-sm font-semibold text-primary">Tandai Terbaca</button>
+</header>
+<!-- Notification List -->
+<main class="flex flex-col gap-2 p-4">
+<!-- Today's Notifications -->
+<div class="flex flex-col gap-4">
+<h2 class="text-sm font-bold uppercase tracking-wider text-text-secondary-light dark:text-text-secondary-dark">Hari Ini</h2>
+<!-- Notification Item 1: Donation Complete -->
+<div class="flex items-start gap-4 rounded-lg bg-white dark:bg-gray-800 p-4 shadow-sm">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-primary-light text-primary">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-text-light dark:text-text-dark">Donasi Selesai!</p>
+<p class="mt-1 text-sm text-text-secondary-light dark:text-text-secondary-dark">Donasi berhasil! Poin sebesar 500 telah ditambahkan ke akun Anda.</p>
+<p class="mt-2 text-xs text-primary">2 jam yang lalu</p>
+</div>
+<div class="flex size-7 shrink-0 items-center justify-start pt-1">
+<div class="size-2.5 rounded-full bg-primary"></div>
+</div>
+</div>
+<!-- Notification Item 2: Promo -->
+<div class="flex items-start gap-4 rounded-lg bg-white dark:bg-gray-800 p-4 shadow-sm">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-500 dark:bg-blue-900/50 dark:text-blue-400">
+<span class="material-symbols-outlined">campaign</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-text-light dark:text-text-dark">Promo Poin Ganda</p>
+<p class="mt-1 text-sm text-text-secondary-light dark:text-text-secondary-dark">Dapatkan poin dobel untuk donasi botol plastik minggu ini! Jangan sampai ketinggalan.</p>
+<p class="mt-2 text-xs text-text-secondary-light dark:text-text-secondary-dark">10 jam yang lalu</p>
+</div>
+<div class="flex size-7 shrink-0 items-center justify-start pt-1">
+<div class="size-2.5 rounded-full bg-blue-500 dark:bg-blue-400"></div>
+</div>
+</div>
+</div>
+<!-- Yesterday's Notifications -->
+<div class="mt-4 flex flex-col gap-4">
+<h2 class="text-sm font-bold uppercase tracking-wider text-text-secondary-light dark:text-text-secondary-dark">Kemarin</h2>
+<!-- Notification Item 3: Pickup Scheduled -->
+<div class="flex items-start gap-4 rounded-lg bg-white dark:bg-gray-800 p-4 shadow-sm">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-primary-light text-primary">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-text-light dark:text-text-dark">Penjemputan dijadwalkan</p>
+<p class="mt-1 text-sm text-text-secondary-light dark:text-text-secondary-dark">Driver kami sedang dalam perjalanan untuk mengambil donasi Anda pada pukul 14:00.</p>
+<p class="mt-2 text-xs text-text-secondary-light dark:text-text-secondary-dark">1 hari yang lalu</p>
+</div>
+</div>
+</div>
+<!-- Last Week's Notifications -->
+<div class="mt-4 flex flex-col gap-4">
+<h2 class="text-sm font-bold uppercase tracking-wider text-text-secondary-light dark:text-text-secondary-dark">Minggu Lalu</h2>
+<!-- Notification Item 4: App Update -->
+<div class="flex items-start gap-4 rounded-lg bg-white dark:bg-gray-800 p-4 shadow-sm">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-orange-100 text-orange-500 dark:bg-orange-900/50 dark:text-orange-400">
+<span class="material-symbols-outlined">system_update</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-text-light dark:text-text-dark">Pembaruan Aplikasi</p>
+<p class="mt-1 text-sm text-text-secondary-light dark:text-text-secondary-dark">Versi baru aplikasi tersedia. Perbarui sekarang untuk fitur terbaru dan keamanan yang lebih baik.</p>
+<p class="mt-2 text-xs text-text-secondary-light dark:text-text-secondary-dark">5 hari yang lalu</p>
+</div>
+</div>
+<!-- Notification Item 5: Cashout -->
+<div class="flex items-start gap-4 rounded-lg bg-white dark:bg-gray-800 p-4 shadow-sm">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-primary-light text-primary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-text-light dark:text-text-dark">Penarikan Dana Berhasil</p>
+<p class="mt-1 text-sm text-text-secondary-light dark:text-text-secondary-dark">Penarikan tunai sebesar Rp 50.000 telah berhasil diproses.</p>
+<p class="mt-2 text-xs text-text-secondary-light dark:text-text-secondary-dark">6 hari yang lalu</p>
+</div>
+</div>
+</div>
+<!-- Empty State Example (commented out) -->
+<!--
+       <div class="flex flex-col items-center justify-center text-center pt-24">
+            <div class="flex items-center justify-center size-24 bg-primary-light rounded-full text-primary">
+                <span class="material-symbols-outlined !text-5xl">notifications_off</span>
+            </div>
+            <h3 class="mt-6 text-lg font-bold text-text-light dark:text-text-dark">Belum ada notifikasi</h3>
+            <p class="mt-2 max-w-xs text-sm text-text-secondary-light dark:text-text-secondary-dark">
+                Semua pembaruan penting tentang donasi, poin, dan promo akan muncul di sini.
+            </p>
+       </div>
+       -->
+</main>
+</div>
+</body></html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beranda - Aplikasi Donasi Sampah</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2E8B57", // Eco Green
+            "secondary": "#2196F3", // Trust Blue
+            "accent": "#FFC107", // Accent Yellow
+            "background-light": "#f6f8f6",
+            "background-dark": "#102210",
+            "text-light": "#333333",
+            "text-dark": "#E0E0E0",
+            "card-light": "#FFFFFF",
+            "card-dark": "#1A2E1A",
+            "border-light": "#E0E0E0",
+            "border-dark": "#2C402C",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem", // 8px
+            "lg": "0.75rem", // 12px
+            "xl": "1rem", // 16px
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden text-text-light dark:text-text-dark">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAL6Es4iqCSXwGabqajhrOp9WKOHls4-coMCYr1K7B9ZZwl3HsvN7RULNIhkyHPY7OWODh63ShfTm9JZ3RIxoWyOnEVC7PlLC-zWKN_i1R_ST1VthEXV2B2eeZ0RpLhTJUVl2ESINp4I0tAO0zWpkOSCw2u5dN9kfA9Eht92YElfnXuQ8Q-pFS8AmwlTRaTEPPLla3_ygI9OnWpyRq1G32rDTWrmqlWYmIcTohKC22JS-N0hUA840Z6fqG4l2bCuQLRUNGmymky_Os");'></div>
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">Selamat Pagi, Budi!</h2>
+</div>
+<div class="flex items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col flex-1 pb-24">
+<!-- Card Poin -->
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm bg-card-light dark:bg-card-dark overflow-hidden">
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4">
+<p class="text-text-light/80 dark:text-text-dark/80 text-base font-medium leading-tight">Poin Anda</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent text-4xl">workspace_premium</span>
+<p class="text-accent text-3xl font-bold leading-tight tracking-tight">15.250</p>
+</div>
+<p class="text-text-light/60 dark:text-text-dark/60 text-sm font-normal leading-normal">Setara dengan Rp 15.250</p>
+<div class="flex items-end gap-3 justify-start pt-3">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal gap-2">
+<span class="material-symbols-outlined">card_giftcard</span>
+<span class="truncate">Redeem Poin</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary dark:bg-primary/30 dark:text-green-300 text-sm font-bold leading-normal gap-2">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="truncate">Tarik Tunai</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- TextGrid (Aksi Cepat) -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(100px,1fr))] gap-3 px-4">
+<div class="flex flex-1 gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col items-center text-center">
+<div class="text-primary text-3xl"><span class="material-symbols-outlined">recycling</span></div>
+<h2 class="text-text-light dark:text-text-dark text-sm font-bold leading-tight">Donasi Sekarang</h2>
+</div>
+<div class="flex flex-1 gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col items-center text-center">
+<div class="text-primary text-3xl"><span class="material-symbols-outlined">local_shipping</span></div>
+<h2 class="text-text-light dark:text-text-dark text-sm font-bold leading-tight">Lacak Donasi</h2>
+</div>
+<div class="flex flex-1 gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col items-center text-center">
+<div class="text-primary text-3xl"><span class="material-symbols-outlined">help_center</span></div>
+<h2 class="text-text-light dark:text-text-dark text-sm font-bold leading-tight">Pusat Bantuan</h2>
+</div>
+</div>
+<!-- Stats (Ringkasan Dampak) -->
+<div class="flex flex-wrap gap-4 p-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-4 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+<p class="text-text-light/80 dark:text-text-dark/80 text-sm font-medium leading-normal">Total Sampah Terkumpul</p>
+<p class="text-text-light dark:text-text-dark tracking-light text-2xl font-bold leading-tight">15.2 kg</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-4 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+<p class="text-text-light/80 dark:text-text-dark/80 text-sm font-medium leading-normal">Estimasi Emisi CO2 Berkurang</p>
+<p class="text-text-light dark:text-text-dark tracking-light text-2xl font-bold leading-tight">25 kg</p>
+</div>
+</div>
+<!-- SectionHeader -->
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Informasi Terbaru</h2>
+<!-- Information Feed -->
+<div class="flex flex-col gap-4 px-4">
+<div class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-3 shadow-sm">
+<div class="w-24 h-24 shrink-0 bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Person sorting plastic bottles into a recycling bin." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAme4vsXN0ZmQ3IIhrUBk6f_hhU9T0TIVtKvY_MeP_wBbRe-Cz9IkAzor-2ByLy9gXlkHI3J4hUii-MI8ZtNUIUeF3ozVmwfSDpXGde0d-6jx3IYMsXFO6Wj4T3e_tB_-2ZeVac3Rkemozwyhqo7-ny5kZECi7CntwabW3CXvndZlYK5Y_fisIbfj0hw2Mik46sYlhEmwBYc47JEwhGU6Di8DCJVWoYU-LgxDAYCUW1jJT33xKUg67wTzTSIRvNJZmJOQRT0_CN41E");'></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Cara Memilah Sampah Plastik</h3>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal line-clamp-2">Pelajari cara mudah memilah sampah plastik di rumah untuk didonasikan.</p>
+<a class="text-secondary text-sm font-bold mt-1" href="#">Baca Selengkapnya</a>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-3 shadow-sm">
+<div class="w-24 h-24 shrink-0 bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="A graphic showing double points promotion." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBq7CbQpHjLkY2v5rW7rWmNgbsRIDrYNrF5H_y97UjbA5PRXD9XdAh3F3Tp65n_Hl7jjjSIyd9Wg2rAFYHXy_EezUcyH_LqSWyuy-YX_P46sXBZsC5TBQaoybfQHjTQoMXYLn5JZUCaZuiZWnS4Y1poRh2ZrVVVYVsCGczKuiW2S9vuwUxHoXfLuinXHzoTtbJimasOK9zq_QvyQ3bmcWHUPFCGYMXRxu1BORmNXcn-Y3EeCX6hq5wCEGkM8QYNWOQ8vA9W_CZjCJE");'></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Promo Poin Ganda Minggu Ini!</h3>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal line-clamp-2">Dapatkan poin ganda untuk setiap donasi sampah organik selama seminggu penuh.</p>
+<a class="text-secondary text-sm font-bold mt-1" href="#">Lihat Detail</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 h-20 bg-card-light dark:bg-card-dark border-t border-border-light dark:border-border-dark shadow-[0_-2px_10px_rgba(0,0,0,0.05)] dark:shadow-[0_-2px_10px_rgba(0,0,0,0.2)]">
+<div class="grid h-full max-w-lg grid-cols-4 mx-auto font-medium">
+<button class="inline-flex flex-col items-center justify-center px-5 group text-primary" type="button">
+<span class="material-symbols-outlined text-2xl mb-1">home</span>
+<span class="text-xs font-bold">Beranda</span>
+</button>
+<button class="inline-flex flex-col items-center justify-center px-5 hover:bg-gray-50 dark:hover:bg-gray-800 group text-text-light/60 dark:text-text-dark/60" type="button">
+<span class="material-symbols-outlined text-2xl mb-1">history</span>
+<span class="text-xs">Riwayat</span>
+</button>
+<button class="inline-flex flex-col items-center justify-center px-5 hover:bg-gray-50 dark:hover:bg-gray-800 group text-text-light/60 dark:text-text-dark/60" type="button">
+<span class="material-symbols-outlined text-2xl mb-1">workspace_premium</span>
+<span class="text-xs">Poin</span>
+</button>
+<button class="inline-flex flex-col items-center justify-center px-5 hover:bg-gray-50 dark:hover:bg-gray-800 group text-text-light/60 dark:text-text-dark/60" type="button">
+<span class="material-symbols-outlined text-2xl mb-1">person</span>
+<span class="text-xs">Akun</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>
